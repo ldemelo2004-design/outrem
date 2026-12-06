@@ -1,0 +1,2 @@
+# Initial text protocol
+Five-minute sessions, bilateral criteria, global transactional lock, short queue leases, private decisions, unique permanent conversations, idempotent message IDs. Polling is an interim implementation; Realtime, scalable locking, retention, session continuity on route changes, abuse controls, pagination and validation are pending. Do not release until these are resolved.
