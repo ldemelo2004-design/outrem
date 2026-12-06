@@ -1,0 +1,3 @@
+# Outrem Human Interface System
+
+Referência: conceito visual aprovado com duas superfícies ovais parcialmente sobrepostas, porcelana, prata, titânio, grafite e azul sereno. A versão SVG inicial é uma interpretação vetorial, não a arte 3D final. Materiais claros, contraste legível, transparência limitada à navegação. Tipografia de sistema licenciada. Fotografias individuais e arte tridimensional final ainda pendentes.
